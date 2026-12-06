@@ -737,7 +737,7 @@ footer {
     }
 
     .about_image {
-        display: none;
+        display: block;
     }
 
     .about_cards {
