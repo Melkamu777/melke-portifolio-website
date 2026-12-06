@@ -729,7 +729,9 @@ footer {
     }
 
     .header_image {
-        width: 60vw;
+        width: 45%;
+        max-width: 240px;
+        margin: 0 auto;
     }
 
     #about {
