@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/god1.jpg" type="images/jpeg">
+    <title>MY Personal Portfolio</title>
+
+    <!-- Unicons -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+    <!-- Google Fonts (Outfit & Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+
+    <!-- AOS (Animate on Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+    <nav>
+        <div class="container nav_container">
+            <a href="index.html" class="nav_logo">
+                <img src="images/phtouni.jpg" alt="Melkamu Tagesse Logo">
+            </a>
+            <ul class="nav_menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav_buttons">
+                <button class="nav_theme-btn" aria-label="Toggle theme"><i class="uil uil-moon"></i></button>
+                <button class="nav_toggle-open" aria-label="Open menu"><i class="uil uil-bars"></i></button>
+                <button class="nav_toggle-close" aria-label="Close menu"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container header_container">
+            <article class="header_image" data-aos="fade-up" data-aos-delay="700">
+                <img src="images/ml12.jpg" alt="Melkamu Tagesse Portrait">
+            </article>
+            <article class="header_content" data-aos="fade-in">
+                <h4>Hi, I'm <span>Melkamu Tagesse</span>. And I'll</h4>
+                <h1>Get your Web Development<br> on online the right way</h1>
+                <p>
+                    Are you looking for a professional developer to put your web development skills to develop on
+                     online? You have come to the right place! I've helped you by giving ideas to develop skills.
+                           Hire me today!
+                </p>
+                <div class="header_cta">
+                    <a href="#contact" class="btn primary">Hire Me</a>
+                    <a href="#projects" class="btn">Projects</a>
+                </div>
+            </article>
+            <ul class="header_socials">
+                <li><a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="uil uil-facebook-f"></i></a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="uil uil-github-alt"></i></a></li>
+                <li><a href="mailto:mk09777733@gmail.com" aria-label="Email"><i class="uil uil-envelope"></i></a></li>
+                <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="uil uil-telegram-alt"></i></a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container about_container">
+            <div class="about_image">
+                <img src="images/mm12.jpg" alt="About Melkamu Tagesse">
+            </div>
+            <div class="about_details" data-aos="fade-in" data-aos-delay="300">
+                <h1>About Me</h1>
+                <div class="about_cards">
+                    <article class="about_card">
+                        <i class="uil uil-award-alt"></i>
+                        <h4>Experience</h4>
+                        <small>2+ Years Working</small>
+                    </article>
+                    <article class="about_card">
+                        <i class="uil uil-folder-check"></i>
+                        <h4>Projects</h4>
+                        <small>1+ Completed</small>
+                    </article>
+                    <article class="about_card">
+                        <i class="uil uil-users-alt"></i>
+                        <h4>Clients</h4>
+                        <small>2+ Happy Clients</small>
+                    </article>
+                </div>
+                <p>
+                    Hi, my name is Melkamu Tagesse from Hosanna. I'm a full-stack web developer
+                    dedicated to building fast, responsive, and user-friendly web applications.
+                    My top priority is helping web development grow online with clean code and modern
+                    design. Get in touch today with the details of your project and let's get started!
+                </p>
+                <a href="#contact" class="btn primary"><i class="uil uil-envelope-send"></i> Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h1>Services</h1>
+        <p>End-to-end web development solutions tailored to bring your development from concept to web development.</p>
+        <div class="container services_container">
+            <ul class="services_left">
+                <li class="services_item active" data-service="frontend">
+                    <span><i class="uil uil-desktop"></i></span>
+                    <div>
+                        <h3>Frontend</h3>
+                        <p>2 projects</p>
+                    </div>
+                </li>
+                <li class="services_item" data-service="backend">
+                    <span><i class="uil uil-server"></i></span>
+                    <div>
+                        <h3>Backend</h3>
+                        <p>2 projects</p>
+                    </div>
+                </li>
+                <li class="services_item" data-service="fullstack">
+                    <span><i class="uil uil-apps"></i></span>
+                    <div>
+                        <h3>Fullstack</h3>
+                        <p>0 projects</p>
+                    </div>
+                </li>
+            </ul>
+            <article class="services_right" data-aos="fade-in" data-aos-delay="200">
+                <h3>Frontend Development</h3>
+                <p>
+                    I build responsive, accessible, and interactive user interfaces using modern HTML5,
+                    CSS3, JavaScript, and React. Every layout is engineered to look sharp and perform
+                    smoothly across mobile phones, tablets, and desktop monitors.
+                </p>
+                <p>
+                    From pixel-accurate landing pages to dynamic web applications, I focus on clean
+                    component architecture, semantic markup, and fast page load times.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>Recent Projects</h1>
+        <p>Selected frontend, backend, and full-stack applications crafted with modern web technologies.</p>
+        <ul class="projects_categories">
+            <li class="active" data-filter="all">All</li>
+            <li data-filter=".frontend">Frontend</li>
+            <li data-filter=".backend">Backend</li>
+            <li data-filter=".fullstack">Fullstack</li>
+        </ul>
+
+        <div class="container projects_container" data-aos="fade-in">
+            <article class="project mix backend">
+                <div class="project_image">
+                    <img src="images/hms.jpg" alt="Hospital Management System screenshot">
+                </div>
+                <h3>Hospital Management System (Backend)</h3>
+                <p>
+                    Complete hospital management platform featuring patient registration,
+                    appointment scheduling, doctor records, and billing integration.
+                </p>
+                <div class="project_cta">
+                    <a href="https://github.com" class="btn sm primary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </article>
+
+            <article class="project mix frontend">
+                <div class="project_image">
+                    <img src="images/expressioncalcut.jpg" alt="Expression Calculator screenshot">
+                </div>
+                <h3>Expression Calculator (Frontend)</h3>
+                <p>
+                    Responsive math expression evaluator supporting operator precedence,
+                    parentheses parsing, keyboard input, and dark/light theme support.
+                </p>
+                <div class="project_cta">
+                    <a href="https://github.com" class="btn sm primary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </article>
+
+            <article class="project mix backend">
+                <div class="project_image">
+                    <img src="images/electrictyBS.jpg" alt="Electricity Consumption and Billing System screenshot">
+                </div>
+                <h3>Electricity Consumption  Billing System (Backend)</h3>
+                <p>
+                    Automated utility metering and billing backend tracking kilowatt-hour usage,
+                    tariff calculation, customer invoices, and payment records.
+                </p>
+                <div class="project_cta">
+                    <a href="https://github.com" class="btn sm primary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="swiper">
+        <h1>What My Clients Say</h1>
+        <p>This is what my clients say about me and my work.</p>
+        <div class="swiper-wrapper">
+            <figure class="swiper-slide">
+                <figcaption>
+                    Melkamu delivered our company website ahead of schedule with clean code and
+                    a responsive layout that boosted our online inquiries right away.
+                </figcaption>
+                <div class="swiper-client">
+                    <div class="swiper-client-avatar">
+                        <img src="images/photonew3.jpg" alt="Nana Ama MzBrown">
+                    </div>
+                    <div class="swiper-client-details">
+                        <h5>Nana Ama MzBrown</h5>
+                        <small>Actress &amp; Business Owner</small>
+                    </div>
+                </div>
+            </figure>
+
+            <figure class="swiper-slide">
+                <figcaption>
+                    Working with Melkamu was seamless from start to finish. He turned our rough
+                    requirements into a fast, modern web application.
+                </figcaption>
+                <div class="swiper-client">
+                    <div class="swiper-client-avatar">
+                        <img src="images/photodorm.jpg" alt="Dawit Bekele">
+                    </div>
+                    <div class="swiper-client-details">
+                        <h5>Dawit Bekele</h5>
+                        <small>Startup Founder</small>
+                    </div>
+                </div>
+            </figure>
+        </div>
+        <div class="swiper-pagination"></div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container contact_container">
+            <ul class="contact_list">
+                <li data-aos="fade-in">
+                    <a href="mailto:mk09777733@gmail.com" class="contact_list-item" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                        <i class="uil uil-envelope"></i>
+                    </a>
+                </li>
+                <li data-aos="fade-in" data-aos-delay="150">
+                    <a href="https://www.messenger.com/t/100087217880007" class="contact_list-item" target="_blank" rel="noopener noreferrer" aria-label="Messenger">
+                        <i class="uil uil-facebook-messenger-alt"></i>
+                    </a>
+                </li>
+                <li data-aos="fade-in" data-aos-delay="300">
+                    <a href="https://faq.whatsapp.com/5913398998672934/?helpref=uf_share" class="contact_list-item" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="uil uil-whatsapp"></i>
+                    </a>
+                </li>
+                <li data-aos="fade-in" data-aos-delay="450">
+                    <a href="tel:+251973251948" class="contact_list-item" aria-label="Phone">
+                        <i class="uil uil-phone"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <form action="https://formsubmit.co/mk09777733@gmail.com" method="POST" class="contact_form" data-aos="fade-up" data-aos-delay="600">
+                <input type="text" name="Name" placeholder="Full Name" required>
+                <input type="email" name="Email" placeholder="Email Address" required>
+                <textarea rows="7" name="Message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <ul class="footer_menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <ul class="footer_socials">
+                <li><a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="uil uil-facebook-f"></i></a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="uil uil-github-alt"></i></a></li>
+                <li><a href="mailto:mk09777733@gmail.com" aria-label="Email"><i class="uil uil-envelope"></i></a></li>
+                <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="uil uil-telegram-alt"></i></a></li>
+            </ul>
+        </div>
+        <div class="footer_copyright">
+            <small>2026 Melkamu Tagesse &copy; All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1500, offset: 80 });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
