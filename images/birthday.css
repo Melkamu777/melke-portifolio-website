@@ -1,0 +1,145 @@
+
+/* GENERAL PAGE STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+    padding: 25px 15px;
+}
+
+/* BIRTHDAY TITLE */
+h1 {
+    font-size: 20px;
+    margin-bottom: 50px;
+    color: red;
+}
+
+/* PROFILE PHOTO */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+/* AGE AND DATE - VERTICAL COLUMN */
+.age,
+.date {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #ffb6c1;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 12px auto;
+}
+
+/* BIRTHDAY MESSAGE */
+.message {
+    font-size: 18px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+/* GIFT IMAGE */
+.gift {
+    width: 150px;
+    max-width: 80%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+}
+
+/* GALLERY - VERTICAL COLUMN */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+/* THUMBNAIL CONTAINER */
+.gallery details {
+    width: 100%;
+    max-width: 250px;
+}
+
+/* THUMBNAIL IMAGES */
+.thumbnail {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 3px solid white;
+    transition: transform 0.3s ease;
+}
+
+.thumbnail:hover {
+    transform: scale(1.04);
+}
+
+/* FULL PHOTO */
+.full-photo {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 12px;
+}
+
+/* VIDEO */
+video {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 15px auto;
+    border-radius: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .profile-photo {
+        width: 125px;
+        height: 125px;
+    }
+
+    .age,
+    .date {
+        font-size: 19px;
+    }
+
+    .message {
+        font-size: 16px;
+    }
+
+    .thumbnail {
+        height: 150px;
+    }
+}
+
