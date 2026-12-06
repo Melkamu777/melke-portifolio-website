@@ -730,14 +730,15 @@ footer {
     }
 
     .header_image {
-        width: 8.5rem;
-        height: 8.5rem;
+        width: 140px;
+        height: 140px;
+        aspect-ratio: 1 / 1;
         margin: 0 auto;
         border-radius: 50%;
-        border: 3px;
-        padding:0.25rem;
+        border: 3px solid var(--color-primary);
+        padding: 4px;
         bakground: var(--big-main);
-        box-shadow: 0 0.8rem 1.5rem;
+        box-shadow: border-box;
     }
 
     .header_image img {
