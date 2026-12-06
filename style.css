@@ -721,7 +721,8 @@ footer {
 
     .header_content {
         width: var(--container-width-sm);
-        padding-bottom: 3rem;
+        margin-top: 1rem;
+        padding-bottom: 2rem;
     }
 
     .header_socials {
@@ -729,8 +730,8 @@ footer {
     }
 
     .header_image {
-        width: 45%;
-        max-width: 240px;
+        width: 40%;
+        max-width: 160px;
         margin: 0 auto;
     }
 
